@@ -1,0 +1,1 @@
+Hardware hacking is the process of extracting data from the physical chip. This can be done by soldering pins to the board and connecting with wires to a another device, usually a JTAG debugger is utilized to assist.
