@@ -1,1 +1,2 @@
 UART(Universal Asynchronous Receiver / Transmitter) a microchip equipped with programming that controls a computer’s interface to its attached serial device. Essentially this allows the device to talk and exchange data with modems and other serial devices over two wires, one for transmission and one to receive incoming data.
+![](https://www.circuitbasics.com/wp-content/uploads/2016/01/Introduction-to-UART-Basic-Connection-Diagram.png)
