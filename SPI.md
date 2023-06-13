@@ -1,0 +1,2 @@
+SPI(Serial Peripheral Interface) is an interface bus that is commonly used for sending data between microcontrollers and small peripherals, this could be shift registers, sensors, and SD cards. To select a device to talk to it uses separate clock and data lines, as well as a select line.
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/SPI_three_slaves_daisy_chained.svg/350px-SPI_three_slaves_daisy_chained.svg.png)
