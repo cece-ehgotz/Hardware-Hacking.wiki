@@ -1,0 +1,1 @@
+This website is a good reference when hardware hacking a Phillips Hue Bridge: https://colinoflynn.com/2016/07/getting-root-on-philips-hue-bridge-2-0/
