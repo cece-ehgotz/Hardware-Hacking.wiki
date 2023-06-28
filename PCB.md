@@ -1,3 +1,5 @@
+PCB (Printed 
+> 
 ![](https://builtin.com/sites/www.builtin.com/files/styles/ckeditor_optimize/public/inline-images/1_transistor.png)
 > 
 Transistors: Semiconductor used to amplify or switch electrical signals and power.
